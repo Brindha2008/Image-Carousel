@@ -112,7 +112,7 @@ export default function App() {
 ## OUTPUT
 <img width="1917" height="982" alt="image" src="https://github.com/user-attachments/assets/8dc36692-f921-486d-94da-13c941baca32" />
 <img width="1917" height="752" alt="image" src="https://github.com/user-attachments/assets/fdbaa982-070f-4a62-947d-76ff231c91ac" />
-<img width="1917" height="855" alt="image" src="https://github.com/user-attachments/assets/192fda35-d409-4616-a825-7fc16b572c5e" />
+
 
 
 
